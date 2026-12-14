@@ -2,8 +2,6 @@
 
 An end-to-end automated data pipeline designed to extract, clean, validate, and reconcile corporate expense records from **SAP extracts (`.csv`)** against **HR employee and cost center directories (`.xlsx`)**. 
 
-This project was built specifically to demonstrate the core technical competencies required by the **Automation Team at Fresenius Medical Care**: writing analytical SQL queries, building Python data-processing and automation scripts, designing relational data models, reconciling multi-source business data, and delivering clean, well-documented solutions for Finance and HR stakeholders.
-
 ---
 
 ## Business Purpose & Role Alignment
