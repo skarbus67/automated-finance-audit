@@ -6,7 +6,7 @@ An end-to-end automated data pipeline designed to extract, clean, validate, and 
 
 ## Business Purpose & Role Alignment
 
-In large organizations, data exported from ERP systems (like SAP) and HR directories often contain formatting inconsistencies, missing identifiers, or policy violations that require manual verification. This pipeline automates the entire audit workflow and directly addresses the key responsibilities of the role:
+In large organizations, data exported from ERP systems (like SAP) and HR directories often contain formatting inconsistencies, missing identifiers, or policy violations that require manual verification. This pipeline automates the entire audit workflow:
 
 * **Clean, Reconcile & Validate Business Data:** Automatically detects discrepancies between SAP expense extracts and HR master data stored in Excel.
 * **Python Automation & ETL Scripting:** Implements a modular Python pipeline handling inconsistent date formats, messy number separators, multi-currency conversion, and automated quarantine of corrupted records.
